@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+
+<body style="background-color: rgb(52, 59, 77); color: white;">
+
+    <h1 style="text-align: center; margin-top: 100px;">Calculator</h1>
+
+    <div class="calculator" 
+         style="
+         width: 350px;
+         height: auto;
+         border: none;
+         margin: auto;
+         background-color: #3b4a5a;
+         padding: 20px;
+         border-radius: 10px;
+         box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+         ">
+
+        <!-- Display -->
+        <div style="
+            width: 100%;
+            margin-bottom: 15px;
+        ">
+            <input
+                id="result"
+                type="text"
+                placeholder="0"
+                style="
+                width: 100%;
+                height: 50px;
+                border: none;
+                border-radius: 5px;
+                padding: 10px;
+                font-size: 22px;
+                text-align: right;
+                box-sizing: border-box;
+                
+                
+
+                "
+            >
+        </div>
+
+        <!-- Buttons Grid -->
+        <div class="buttons"
+             style="
+             display: grid;
+             grid-template-columns: repeat(4, 1fr);
+             gap: 1px;
+             ">
+
+            <button onclick="displayData('7')" style="height: 55px; font-size: 20px;">7</button>
+            <button onclick="displayData('8')" style="height: 55px; font-size: 20px;">8</button>
+            <button onclick="displayData('9')" style="height: 55px; font-size: 20px;">9</button>
+            <button onclick="displayData('*')" style="height: 55px; font-size: 20px;">×</button>
+ 
+            <button onclick="displayData('4')" style="height: 55px; font-size: 20px;">4</button>
+            <button onclick="displayData('5')" style="height: 55px; font-size: 20px;">5</button>
+            <button onclick="displayData('6')" style="height: 55px; font-size: 20px;">6</button>
+            <button onclick="displayData('-')" style="height: 55px; font-size: 20px;">−</button>
+
+            <button onclick="displayData('1')" style="height: 55px; font-size: 20px;">1</button>
+            <button onclick="displayData('2')" style="height: 55px; font-size: 20px;">2</button>
+            <button onclick="displayData('3')" style="height: 55px; font-size: 20px;">3</button>
+            <button onclick="displayData('+')" style="height: 55px; font-size: 20px;">+</button>
+
+            <button onclick="allClear()" style="height: 55px; font-size: 20px;">AC</button>
+            <button onclick="displayData('0')" style="height: 55px; font-size: 20px;">0</button>
+            <button onclick="displayData('/')" style="height: 55px; font-size: 20px;">%</button>
+            <button onclick="calculate()" style="height: 55px; font-size: 20px;">=</button>
+
+            <button onclick="deleteLast()" style="height: 55px; font-size: 20px; grid-column: span 4;">back</button>
+
+        </div>
+
+    </div>
+
+</body>
+<script src="./script.js"></script>
+</html>
